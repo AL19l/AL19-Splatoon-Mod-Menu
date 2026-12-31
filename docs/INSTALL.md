@@ -5,7 +5,8 @@
 - Windows 11
 - Cemu 2.6
 - Your own copy of Splatoon for Wii U, Europe/Australia, **version 16 without an update**, title
-  `00050000-10176a00`. A `.wua` file is fine. It is only read by Cemu and never changed.
+  `00050000-10176a00`. A `.wua` file is fine. It is only read, by Cemu and by the Wardrobe, and
+  never changed.
 
 With the later versions 272 and 288, or with a game from another region, the packs do nothing.
 The app tells you if your game does not fit. Cemu's `log.txt` names the version in the line
@@ -51,6 +52,23 @@ applies them as soon as Cemu is closed.
 
 They only work in Octo Valley and its levels. In the plaza, in lobbies, in matches and in
 every other place the pack switches itself off.
+
+### Using the Wardrobe
+
+1. Open the page **Wardrobe**. The app finds the game file through Cemu's own list. If it can not,
+   the page has a button to choose it: a `.wua` file, or the `.rpx` file of an unpacked game. The
+   first time the pictures take a few seconds, after that they are stored.
+2. Click a picture to try the piece on in the preview. Click it again, or **Equip**, to wear it in
+   the game. Drag the figure to turn it, use the mouse wheel to look closer.
+3. Switch on **Story cheats** at the top. Your character wears the outfit in Octo Valley and its
+   levels, and your own clothes everywhere else.
+
+**Restore original** takes everything off. **Random** draws only from the pieces that fit your
+filters. An outfit can be saved with a name, it is then under **Saved Outfits**. Switching the
+outfit on and off and a random outfit can get a key on the **Keybinds** page. Profiles do not contain
+the outfit.
+
+### Emergency key
 
 **Ctrl + Backspace** switches everything off at once. You can change this key and all others
 on the **Keybinds** page.

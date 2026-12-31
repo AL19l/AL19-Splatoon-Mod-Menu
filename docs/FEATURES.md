@@ -128,12 +128,34 @@ separate copy of Cemu with its own save data. Other PCs were not tried yet.
 | Protection of the save data | **Tested** | a boss beaten in a temporary level changed no byte of the save file. With **Allow saving** the same win was saved |
 | Automatic backups | **Tested** | before the first cheat of a session and before saving is allowed |
 
+### Wardrobe
+
+| Feature | State | Remark |
+|---|---|---|
+| All headgear, clothing and shoes | **Tested** | 57 + 99 + 52 pieces, everything version 16 has a finished model for. Each one was worn by the boy and by the girl in the running game |
+| amiibo clothes | **Tested** | all three sets |
+| Hero Suit and Octoling parts | **Tested** | the Hero Suit in all four stages |
+| Event and promotional clothes | **Tested** | the Splatfest Tee and whatever else has a model in version 16. 32 more Splatfest shirts have none, see KNOWN_LIMITATIONS |
+| Pieces that are not for sale | **Tested** | 28 finished pieces that are hidden on the disc, with a filter of their own |
+| Mixing pieces, changing during a level | **Tested** | about 0.2 seconds for a whole outfit, also while the game loads, while time stands still and with fast clicking |
+| Worn by the real character | **Tested** | the game's own models on the game's own skeleton, in all 27 levels, against the 5 bosses and in Octo Valley. Squid form, armor, getting splatted and coming back, restarting a level |
+| Movement and physics | **Tested** | no piece has animations of its own, all of them move with the character's skeleton. The seaweed on the Elite Octoling Scope swings like on an Octoling |
+| Together with own ink colors | **Tested** | the ink parts of the clothes follow, also with a rainbow |
+| Own clothes back when leaving, switching off or closing the app | **Tested** | |
+| Pictures, search, filters, brands | **Tested** | drawn from your own game file |
+| 3D preview, turning all the way around | **Tested** | with the buttons, the mouse wheel and a double click. Dragging with the mouse was not tried by hand |
+| Full outfits, saved outfits, favorites | **Tested** | |
+| Random outfit, restore original | **Tested** | both also as shortcuts |
+| A piece the game does not have, or no memory left | **Tested** | you keep what you have on and the page says so |
+| No effect on how the game plays | **Tested** | running speed, ink per shot and damage per hit are the same with three pieces of Run Speed Up, Ink Saver or Damage Up as in the own clothes |
+| Nothing in the save data | **Tested** | a boss beaten in other clothes and the same boss beaten in the own ones leave exactly the same save file |
+
 ## 4. Menu
 
 | Feature | State | Remark |
 |---|---|---|
 | Menu inside the game | Impossible | Cemu has no interface for it, so it is an app that opens above the game |
-| 13 pages, search, tooltips | **Tested** | |
+| 14 pages, search, tooltips | **Tested** | |
 | Dark and light, accent colors, scale, animations, transparency | **Tested** | |
 | Switches, sliders, lists, color picker | **Tested** | |
 | Shortcuts, menu key can be changed | **Tested** | |

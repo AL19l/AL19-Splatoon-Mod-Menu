@@ -51,6 +51,23 @@ Look at the top of the page: **Story cheats** has to be on, and you have to be i
 in one of its levels. Some cheats only matter in certain situations, the text of each one says
 when.
 
+**The Wardrobe says "The clothes could not be read".**
+It needs your game file. Click **Choose game file** and pick your Splatoon: a `.wua` file, or the
+`.rpx` file in the folder `code` of an unpacked game. Other formats have to be converted first, in
+Cemu's list of games with a right click and **Convert to compressed Wii U archive (.wua)**.
+
+**The outfit is on, but the character does not wear it.**
+**Story cheats** has to be on, and you have to be in Octo Valley or in one of its levels. The page says
+under the preview when the game could not load a piece or has no memory left for it. In that case you
+keep what you have on, and the next level tries it again.
+
+**The Wardrobe says that the packs are older.**
+You updated the app, but Cemu still has the packs of an older version. Close Cemu and click **Update**
+on the General page.
+
+**A piece of clothing looks incomplete for a moment.**
+Cemu translates the shaders of a model when it is shown for the first time. After that it is complete.
+
 **Weapon upgrades do not change right away.**
 Maximum Weapon Upgrades starts with the next level.
 

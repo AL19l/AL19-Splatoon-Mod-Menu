@@ -32,6 +32,18 @@ The app looks for these blocks in the running Cemu and writes only into them, ne
 game's own data. It listens to the shortcuts you chose, and only while the game or the menu is
 in front. It has no connection to the internet and contains no code for one.
 
+**The Wardrobe.** The app opens your own game file, only for reading, and takes the list of clothes,
+their English names and their 3D models from it. From those it draws the pictures and the preview
+itself. The finished pictures are kept in `settings\wardrobe pictures.bin`, so they are there at once
+the next time. Nothing of that is part of the download.
+
+In the game the app only hands over the name of a model and a few facts about it, for example
+whether it hides the hair. The pack then lets the game's own functions load that model and put it on
+the character's skeleton, the way they do it with your real clothes. That is why animations, squid
+form and ink colors fit. The new piece is loaded next to the old one and swapped when it is complete.
+Before that the pack checks that the game has the model and that there is enough memory. If not, you
+keep what you have on.
+
 ## Offline and online
 
 The two packages are separate packs with separate values, profiles and files.
@@ -67,6 +79,7 @@ Every module has a switch or a neutral value, limits for its values, and a way b
 | Movement, survival | off | story gate, player object belongs to the running scene and is you, not an Octoling | neutral values from the next frame on |
 | World, enemies | off | story gate, enemy is no part of a boss where that matters | as above |
 | Camera, HUD | off | story gate, camera of the main picture | the game sets its camera again in every frame |
+| Wardrobe | game's own clothes | story gate, the player is you, the model exists, enough memory is left | the own clothes stay loaded underneath and are shown again |
 | Story and saving | temporary | see below | save backups |
 | Cemu settings | unchanged | Cemu is closed, `settings.xml` has the known format | first version is kept as `cemu settings original.xml` |
 
@@ -86,6 +99,9 @@ finish a level in the normal way with them, the game saves that as usual.
 
 Upgrades bought with Unlimited Power Eggs or in Practice Mode work at once, but the pack only
 remembers them itself. They are gone when you leave Story Mode or switch the cheats off.
+
+The Wardrobe writes nothing into the save data at all. What your character owns and wears in the
+game stays as it is.
 
 **Story Mode > Allow saving** lifts this, after a question and with a new backup, and only until
 the game is closed.

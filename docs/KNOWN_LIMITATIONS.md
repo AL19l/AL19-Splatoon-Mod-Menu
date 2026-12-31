@@ -71,6 +71,26 @@ For the same reason there is no custom FPS limit: a limit below 60 slows the who
 - Extreme values can spoil a level, for example when enemies or the player move far faster than
   the level was made for.
 
+## Wardrobe
+
+- **Only the look changes.** Abilities, brands and prices of a piece have no effect, and nothing is
+  added to your collection in the game.
+- It shows what version 16 of the game contains: 180 pieces from the game's own list and 28 more that
+  are finished on the disc but not for sale in this version. Clothes that came with later updates are
+  only there if they are among those 28.
+- The list also names 50 pieces that exist only as grey dummies with the word "SAMPLE" on them, and 33
+  without any model, 32 of them Splatfest shirts. There is nothing to put on, so they are left out.
+- Nintendo never named some hidden pieces in English. The app calls them "Unnamed ...".
+- It works in Octo Valley and its levels. In the plaza, in lobbies and in the Battle Dojo you wear
+  your own clothes.
+- Weapon and ink tank stay, the levels need them. Armor protects you as always, but you see your
+  outfit instead of it.
+- The app reads the clothes from the game file: a `.wua` file, or a game that is unpacked into
+  folders. It can not read `.wud`, `.wux` and `.iso` files. Cemu can convert those to `.wua`.
+- The first time you put a piece on, Cemu may need a moment to translate its shaders. Until then
+  parts of it can be missing.
+- The preview shows the figure standing, without the movements it has in the game.
+
 ## Cemu
 
 - After about 30 different levels in one session Cemu 2.6 ends with "Out-of-memory in GPU
