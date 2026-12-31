@@ -1,10 +1,10 @@
 # AL19 Splatoon Mod Menu
 
 A mod menu for the first Splatoon (Wii U) in the Cemu emulator. Choose your own ink colors, get a
-sharper picture and use cheats in the offline Story Mode. The menu opens above the game when you
-press Right Shift.
+sharper picture, dress up and use cheats in the offline Story Mode. The menu opens above the game
+when you press Right Shift.
 
-**[Download version 1.0.0](https://github.com/AL19l/AL19-Splatoon-Mod-Menu/releases/latest)**
+**[Download version 1.1.0](https://github.com/AL19l/AL19-Splatoon-Mod-Menu/releases/latest)**
 
 ![The menu in Octo Valley with a few cheats switched on](pictures/menu.png)
 
@@ -19,7 +19,7 @@ game here, and please don't ask for it.
 
 ## Installation
 
-1. Download `AL19-Splatoon-Mod-Menu-1.0.0.zip` from the
+1. Download `AL19-Splatoon-Mod-Menu-1.1.0.zip` from the
    [release page](https://github.com/AL19l/AL19-Splatoon-Mod-Menu/releases/latest) and unpack it.
    The files called "Source code" over there only contain this page.
 2. Close Cemu.
@@ -31,6 +31,9 @@ For cheats, go to Octo Valley, pick what you want and switch on **Story cheats**
 
 [INSTALL](docs/INSTALL.md) has the whole way with good first settings, also without the app.
 [UNINSTALL](docs/UNINSTALL.md) shows how to get rid of everything again.
+
+**You already have an older version?** Close Cemu and the app, put the new files over the old ones, but
+keep your folders `settings` and `profiles`. Then start the app and click **Update**.
 
 ## What it can do
 
@@ -58,6 +61,18 @@ For cheats, go to Octo Valley, pick what you want and switch on **Story cheats**
   speed, free camera, any level or boss and more
 - Every cheat has its own switch, and all of them are off at the start
 - **Ctrl + Backspace** switches everything off at once
+
+### Wardrobe
+
+- Every headgear, clothing and shoes in your game: 208 pieces, also the ones from amiibo, the Hero Suit,
+  the Splatfest Tee and 28 that are finished on the disc but not for sale
+- On your real character in Octo Valley and its levels, changed while you play
+- Pictures, search and filters, a 3D preview that turns all the way around, random outfits, favorites
+  and saved outfits
+- Only the look changes. Your own clothes come back when you leave the Story Mode
+
+The app draws the clothes from your own game file. None of them are in the download, and that is also why
+there is no picture of this page here.
 
 ### Menu
 
